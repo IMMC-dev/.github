@@ -13,7 +13,7 @@
          <path fill="#cc0000" d="M16.944 11h4.306a.75.75 0 0 1 0 1.5h-4.306a5.001 5.001 0 0 1-9.888 0H2.75a.75.75 0 0 1 0-1.5h4.306a5.001 5.001 0 0 1 9.888 0Zm-1.444.75a3.5 3.5 0 1 0-7 0 3.5 3.5 0 0 0 7 0Z"></path>
          </g></g>
           <text x="34" y="30" class="stat-label">Total Commits</text>
-          <text x="450" y="30" text-anchor="end" class="stat-value">794</text>
+          <text x="450" y="30" text-anchor="end" class="stat-value">795</text>
         </g>
 
         <g>
@@ -49,7 +49,7 @@
        <path fill="#cc0000" d="M13.405 1.72a.75.75 0 0 1 0 1.06L12.185 4h4.065A3.75 3.75 0 0 1 20 7.75v8.75a.75.75 0 0 1-1.5 0V7.75a2.25 2.25 0 0 0-2.25-2.25h-4.064l1.22 1.22a.75.75 0 0 1-1.061 1.06l-2.5-2.5a.75.75 0 0 1 0-1.06l2.5-2.5a.75.75 0 0 1 1.06 0ZM4.75 7.25A.75.75 0 0 1 5.5 8v8A.75.75 0 0 1 4 16V8a.75.75 0 0 1 .75-.75Z"></path>
        </g></g>
           <text x="34" y="130" class="stat-label">Merged PRs</text>
-          <text x="450" y="130" text-anchor="end" class="stat-value">3</text>
+          <text x="450" y="130" text-anchor="end" class="stat-value">4</text>
         </g>
 
     <text x="30" y="180" class="stat-label" style="font-weight:600">Top Languages</text>
